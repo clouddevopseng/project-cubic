@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DEV_SERVER = 'dev.example.com'
+        DEV_SERVER = 'test.example.com'
         DEPLOY_PATH = '/var/www/dev-app'
         SSH_CREDENTIALS_ID = 'jenkins-ssh-key'
     }
